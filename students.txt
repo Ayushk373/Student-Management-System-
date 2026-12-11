@@ -1,3 +1,11 @@
 101 Ayush CE 9.5
 102 yash CSE 9
 103 Akshay CE 9.7
+Roll Number: 101
+Name: Ayush
+Percentage: 84.3333
+--------------------------
+Roll Number: 102
+Name: Rahul
+Percentage: 75.6667
+--------------------------
